@@ -1,0 +1,33 @@
+1: Elemental magic, Cost: 1
+     2: Fireball, Cost: 2
+          3: Great fire ball, Cost: 4
+          3: Fire breath, Cost: 4
+               4: Embodiment of fire, Cost: 8
+          3: - 
+          3: - 
+     2: Ice arrow, Cost: 2
+          3: Ice barrier, Cost: 2
+               4: Ice block, Cost: 3
+          3: Blizzard, Cost: 6
+          3: - 
+          3: - 
+     2: Lightning spear, Cost: 2
+          3: Lightning, Cost: 3
+               4: Hammer of Thor, Cost: 5
+               4: kirin, Cost: 6
+               4: - 
+               4: - 
+          3: - 
+          3: - 
+          3: - 
+Dependencies for :Hammer of Thor 
+Elemental magic, Cost: 1, Lightning spear, Cost: 2, Lightning, Cost: 3, Hammer of Thor, Cost: 5, 
+Dependencies for :Blizzard 
+Elemental magic, Cost: 1, Ice arrow, Cost: 2, Blizzard, Cost: 6, 
+Dependencies for :Elemental magic 
+Elemental magic, Cost: 1, 
+Skill 'FakeSkill' not found.
+To get Hammer of Thor you must invest 11 points .
+To get Ice block you must invest 8 points .
+To get Fireball you must invest 3 points .
+Skill 'FakeSkill' not found.
