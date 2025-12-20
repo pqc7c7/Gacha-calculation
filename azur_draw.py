@@ -1,8 +1,5 @@
 import random
 
-
-
-
 def draw():
 	rate = 0.01
 	count = 0
